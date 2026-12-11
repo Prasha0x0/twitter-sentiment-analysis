@@ -1,0 +1,24 @@
+{
+  "rows": 73620,
+  "unique_tweets": 12434,
+  "split": "GroupShuffleSplit by tweet id, 80/20",
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.5705,
+      "f1_macro": 0.5499
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.5649,
+      "f1_macro": 0.5413
+    },
+    {
+      "model": "Naive Bayes",
+      "accuracy": 0.5438,
+      "f1_macro": 0.512
+    }
+  ],
+  "best_model": "Logistic Regression",
+  "random_split_accuracy_leaky": 0.9203
+}
